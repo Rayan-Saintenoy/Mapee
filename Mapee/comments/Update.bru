@@ -1,0 +1,22 @@
+meta {
+  name: Update
+  type: http
+  seq: 5
+}
+
+put {
+  url: http://localhost:3000/api/comments/:id
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: c05db40e-72b5-4aab-a50d-7f0e60d224cb
+}
+
+body:json {
+  {
+    "content": "Génial !",
+    "note": 4
+  }
+}

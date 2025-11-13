@@ -1,0 +1,43 @@
+meta {
+  name: Create
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3000/api/toilets
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "title": "Dans l'eau",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        50.6240639,
+        3.1087141
+      ]
+    },
+    "moyenne": 4.5,
+    "isPublic": true,
+    "isFree": false,
+    "isHandicap": true,
+    "isDry": false,
+    "babyCabin": false,
+    "washbasin": true,
+    "automaticDoor": false,
+    "price": 9,
+    "incidents": {
+      "UP": true,
+      "MID": false,
+      "DOWN": false,
+      "ReportCount": 0,
+      "EndReportCount": 0,
+      "IDUsers": ["IDUser1", "IDUser2"]
+    },
+    "isUsable":true,
+    "IDUser": "c1c0766b-10dc-49b0-847b-2ba6c35a1dbe"
+  }
+}

@@ -1,0 +1,22 @@
+meta {
+  name: Upvote or Downvote a comment
+  type: http
+  seq: 8
+}
+
+patch {
+  url: http://localhost:3000/api/comments/:id/vote
+  body: json
+  auth: none
+}
+
+params:path {
+  id: ebd1595f-1c48-4b34-9a8e-3ca745124c93
+}
+
+body:json {
+  {
+    "IDUser": "e7e2a2a8-58c4-4b39-b77e-56a79ff1fccd",
+    "voteType": "upvote"
+  }
+}

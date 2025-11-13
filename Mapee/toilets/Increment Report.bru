@@ -1,0 +1,22 @@
+meta {
+  name: Increment Report
+  type: http
+  seq: 12
+}
+
+patch {
+  url: http://localhost:3000/api/toilets/incidents/:id
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: bcabcd7b-c58c-45d1-a981-cc9eacce5e09
+}
+
+body:json {
+  {
+    "isReport": false,
+    "IDUser": "62b1cce9-a3c1-47d5-a299-f85f10a26cc9"
+  }
+}

@@ -1,0 +1,72 @@
+name: Push workflows
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+env:
+  front-workdir: ./client
+  back-workdir: ./server
+
+jobs:
+  front-end-unit-test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        working-directory: ${{ env.front-workdir }}
+        shell: bash
+        run: |
+          npm install
+
+      - name: Run unit tests
+        working-directory: ${{ env.front-workdir }}
+        shell: bash
+        run: |
+          npm test
+
+      - name: Run test coverage
+        working-directory: ${{ env.front-workdir }}
+        shell: bash
+        run: |
+          npm run test:cov
+
+  back-end-unit-test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        working-directory: ${{ env.back-workdir }}
+        shell: bash
+        run: |
+          npm install
+
+      - name: Run unit tests
+        working-directory: ${{ env.back-workdir }}
+        shell: bash
+        run: |
+          npm test
+
+      - name: Run test coverage
+        working-directory: ${{ env.back-workdir }}
+        shell: bash
+        run: |
+          npm run test:cov

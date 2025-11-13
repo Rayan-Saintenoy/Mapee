@@ -1,0 +1,16 @@
+meta {
+  name: Adress from lat.lng
+  type: http
+  seq: 8
+}
+
+get {
+  url: https://maps.googleapis.com/maps/api/geocode/json?latlng=LATITUDE,LONGITUDE&key=API_KEY
+  body: none
+  auth: none
+}
+
+params:query {
+  latlng: LATITUDE,LONGITUDE
+  key: API_KEY
+}

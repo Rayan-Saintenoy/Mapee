@@ -1,0 +1,15 @@
+meta {
+  name: GetMe
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://localhost:3000/api/users/me
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImVjMmNjYTFhLWNjOTAtNDQ5MS1hOTlhLTMxYmMzNjZiMjIzZSIsInVzZXJuYW1lIjoiamVzYWlzcGFzIiwibWFpbCI6Implc2Fpc3Bhc0BnbWFpbC5jb20iLCJpYXQiOjE3NTE5ODQwODYsImV4cCI6MTc1MTk4NDk4Nn0.KHNVaqpPra6_2TWHt9b7MAvjXVntntL7RvLc1zJAK0I
+}

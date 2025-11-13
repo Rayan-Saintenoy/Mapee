@@ -1,0 +1,18 @@
+meta {
+  name: sign-in
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3000/api/auth/sign-in
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "mail": "jesaispaslol@gmail.com",
+    "password": "Mypassword123"
+  }
+}

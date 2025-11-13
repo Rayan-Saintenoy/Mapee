@@ -1,0 +1,25 @@
+meta {
+  name: Create
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3000/api/comments
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "content": "test reports !",
+    "note": 5,
+    "upvote": 50,
+    "downvote": 20,
+    "reportCount": 4,
+    "IDToilet": "798010db-0e40-4394-95ed-d3d6405c25d1",
+    "IDUser": "c1c0766b-10dc-49b0-847b-2ba6c35a1dbe",
+    "voters": [],
+    "reporters": []
+  }
+}

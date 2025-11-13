@@ -1,0 +1,15 @@
+meta {
+  name: Get By User
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:3000/api/photos/byuser/:id
+  body: none
+  auth: inherit
+}
+
+params:path {
+  id: c1c0766b-10dc-49b0-847b-2ba6c35a1dbe
+}

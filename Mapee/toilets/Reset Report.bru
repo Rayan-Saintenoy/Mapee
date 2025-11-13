@@ -1,0 +1,15 @@
+meta {
+  name: Reset Report
+  type: http
+  seq: 11
+}
+
+put {
+  url: http://localhost:3000/api/toilets/incidents/:id
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: bcabcd7b-c58c-45d1-a981-cc9eacce5e09
+}

@@ -1,0 +1,15 @@
+meta {
+  name: Delete All By Toilet
+  type: http
+  seq: 7
+}
+
+delete {
+  url: http://localhost:3000/api/comments/all/:id
+  body: none
+  auth: inherit
+}
+
+params:path {
+  id:
+}

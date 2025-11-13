@@ -1,0 +1,23 @@
+meta {
+  name: Update
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/api/users/:id
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: 406fc57e-908d-49d2-a779-8c304138e56e
+}
+
+body:json {
+  {
+    "username": "test",
+    "mail": "test",
+    "password": "1234"
+  }
+}

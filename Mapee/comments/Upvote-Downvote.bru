@@ -1,0 +1,21 @@
+meta {
+  name: Upvote/Downvote
+  type: http
+  seq: 4
+}
+
+patch {
+  url: http://localhost:3000/api/comments/:id
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: e56df228-00e2-4152-b181-2759479813b0
+}
+
+body:json {
+  {
+    "isUpvote": false
+  }
+}
